@@ -1,0 +1,60 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# VSCode / IDE settings
+.vscode/
+.idea/
+*.code-workspace
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs / temp
+logs/
+*.log
+tmp/
+temp/
+
+# Data outputs / large artifacts
+data/
+data_raw/
+data_processed/
+outputs/
+models_checkpoints/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Environment / dependency managers
+.python-version
+poetry.lock
+Pipfile
+Pipfile.lock
+
+# TensorBoard / TF
+events.out.tfevents.*
+
+# Reports and generated docs
+reports/*.html
+reports/*.pdf
+
+
